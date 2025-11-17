@@ -111,14 +111,7 @@ Enable **Google Auth** in Firebase Console.
 
 ---
 
-## 🖼️ Screenshots
-(Add your own images here)
 
-```
-![Home](img/home-preview.png)
-![Search](img/search.png)
-![Watchlist](img/watchlist.png)
-```
 
 ---
 
